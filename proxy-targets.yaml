@@ -1,0 +1,6 @@
+config:
+  - name: "RSMod Local"
+    jav_config_url: https://client.blurite.io/jav_local_233.ws
+    modulus: 8e6c0330d63bd6afc21fbff3c3f9f025a9d7419dab843823f7fd495bc79a99b6e38f082c4ad81947397e80c2e937b94cc6598c3b015e3050a2e7947406f41fcebb6cbf81215dbaf359bd8405618d7baa2c43f88067f4a77d09d2e22965caa0511639f5f189ffab8a144958e66bd1786d0268e1bed572ffe22720e4a9f3f5e021
+    revision: 233.2
+  
